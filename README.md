@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./zeynep.svg" width="100%" alt="Zeynep Baş — Frontend Developer · React.js · Next.js · TypeScript" />
-</p>
-
 ## 👋 Merhaba, ben Zeynep
 
 React ve Next.js ile ölçeklenebilir, performanslı ve erişilebilir arayüzler geliştiren bir **Frontend Developer**'ım.
