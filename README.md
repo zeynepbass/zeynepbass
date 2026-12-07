@@ -5,7 +5,7 @@ Projelerimde temiz mimariye (feature-based yapı, servis katmanı, atomic design
 
 - 🔭 Şu an performans ölçümü ve erişilebilirlik araçları üzerinde çalışıyorum
 - 🌱 TypeScript ile daha güvenli ve sürdürülebilir kod yazmaya odaklanıyorum
-- 🌐 Portfolyo: [zeynepbas.dev](https://zeynepbas.dev)
+- 🌐 Portfolyo: [zeynepbas.codes](https://zeynepbas.codes)
 
 ### 🛠️ Kullandığım Teknolojiler
 
@@ -26,4 +26,4 @@ Projelerimde temiz mimariye (feature-based yapı, servis katmanı, atomic design
 
 ### 📫 İletişim
 
-Benimle [zeynepbas.dev](https://zeynepbas.dev) üzerinden iletişime geçebilirsin.
+Benimle [zeynepbas.codes](https://zeynepbas.codes) üzerinden iletişime geçebilirsin.
